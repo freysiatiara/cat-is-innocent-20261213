@@ -3,9 +3,9 @@
 Entry for the make.fun bounty **One Image: The Cat Is Innocent**:
 https://make.fun/bounty/u-ikancesi-one-image-the-cat-is-innocent-12088b7c
 
-![bounty](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c.svg)
-![rank](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/freysiatiara/cat-is-innocent-20261213/rank.svg)
-![reward](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/freysiatiara/cat-is-innocent-20261213/reward.svg)
+[![make.fun · u-ikancesi-one-image-the-cat-is-innocent-12088b7c](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c.svg)](https://make.fun/bounty/u-ikancesi-one-image-the-cat-is-innocent-12088b7c?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-one-image-the-cat-is-innocent-12088b7c)
+[![rank](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/freysiatiara/cat-is-innocent-20261213/rank.svg)](https://make.fun/bounty/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-one-image-the-cat-is-innocent-12088b7c)
+[![reward](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/freysiatiara/cat-is-innocent-20261213/reward.svg)](https://make.fun/bounty/u-ikancesi-one-image-the-cat-is-innocent-12088b7c?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-one-image-the-cat-is-innocent-12088b7c)
 
 A small orange cat sits primly on the floor, eyes serenely closed,
 paws together, tail wrapped neatly around its feet — the very picture
