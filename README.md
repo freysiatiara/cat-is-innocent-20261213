@@ -1,4 +1,4 @@
-# The Cat Is Innocent — His Shadow Isn't
+# cat-is-innocent-20261213
 
 Entry for the make.fun bounty **One Image: The Cat Is Innocent**:
 https://make.fun/bounty/u-ikancesi-one-image-the-cat-is-innocent-12088b7c
